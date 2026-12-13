@@ -1,10 +1,8 @@
-<div align="center">
-
 # Larissa
 
 ### Technologies & Tools
 
-</div>
+
 
 ---
 
@@ -22,10 +20,4 @@
 - Visual Studio Code
 
 ---
-
-<div align="center">
-
-*Always learning. Always evolving.*
-
-</div>
 
