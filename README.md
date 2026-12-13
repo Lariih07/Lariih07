@@ -11,7 +11,7 @@
 ### 💻 Languages
 - HTML
 - CSS
-- JavaScript
+- TypeScript
 - Python
 
 ### 🛠️ Tools & Technologies
@@ -20,8 +20,8 @@
 - Visual Studio Code
 
 ### 🚀 Currently Learning
-- JavaScript
-- Python
+- TypeScript
+- Astro
 - Software Development
 
 ---
